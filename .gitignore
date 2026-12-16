@@ -42,4 +42,4 @@ next-env.d.ts
 # env files (secrets - never commit)
 
 # env files (secrets - never commit)
-.env*
+config.bat
